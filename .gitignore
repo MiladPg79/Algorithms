@@ -69,3 +69,6 @@ Testing/
 
 # Competitive Programming Helper
 .cph/
+*.bin
+
+*.bin
